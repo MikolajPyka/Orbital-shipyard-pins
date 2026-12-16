@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-16",
+  "seed": 20261216,
+  "recipe": "wariant MTR-3576P",
+  "reelBg": "dock",
+  "seeds": {
+    "seed": 580438181,
+    "sEng": 143009975,
+    "sWing": 63214206,
+    "sTop": 215798598,
+    "pSeed": 79215973,
+    "gSeed": 472319038,
+    "bgSeed": 12,
+    "fSeed": 73421
+  },
+  "fps": 30,
+  "seconds": 12,
+  "music": true,
+  "frames": 360,
+  "code": "MTR-8181",
+  "cls": "arka floty",
+  "kind": "mother",
+  "view": "single",
+  "pal": 12,
+  "ships": 1,
+  "modes": "lead",
+  "g": 111,
+  "vPx": [
+    1152,
+    665
+  ],
+  "line2": "EN ROUTE TO DOCK K-7"
+}
