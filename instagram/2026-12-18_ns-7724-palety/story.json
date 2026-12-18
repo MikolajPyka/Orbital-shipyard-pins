@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-18",
+  "seed": 20261218,
+  "recipe": "wariant PAN-1218U",
+  "reelBg": "megacity",
+  "seeds": {
+    "seed": 282767724,
+    "sEng": 569983724,
+    "sWing": 769250567,
+    "sTop": 264571321,
+    "pSeed": 640900205,
+    "gSeed": 95474608,
+    "bgSeed": 19,
+    "fSeed": 1133
+  },
+  "fps": 30,
+  "seconds": 11.7,
+  "music": true,
+  "frames": 351,
+  "code": "NS-7724",
+  "cls": "krążownik",
+  "kind": "ship",
+  "view": "single",
+  "pal": 12,
+  "ships": 1,
+  "modes": "lead",
+  "g": 111,
+  "vPx": [
+    1120,
+    647
+  ],
+  "line2": ""
+}
