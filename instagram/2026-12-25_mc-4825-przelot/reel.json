@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-25",
+  "seed": 20261225,
+  "recipe": "wariant MC-U1",
+  "reelBg": "megacity",
+  "seeds": {
+    "seed": 799465503,
+    "sEng": 85209,
+    "sWing": 57458,
+    "sTop": 67246,
+    "pSeed": 75200,
+    "gSeed": 63418,
+    "bgSeed": 6161,
+    "fSeed": 25797
+  },
+  "fps": 30,
+  "seconds": 11.7,
+  "music": true,
+  "frames": 351,
+  "code": "MTR-5503",
+  "cls": "arka floty",
+  "kind": "mother",
+  "view": "single",
+  "pal": 12,
+  "ships": 1,
+  "modes": "lead",
+  "g": 69,
+  "vPx": [
+    704,
+    406
+  ],
+  "line2": ""
+}
